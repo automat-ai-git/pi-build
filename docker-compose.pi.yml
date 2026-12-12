@@ -9,6 +9,7 @@ services:
       dockerfile: Dockerfile
     container_name: pi
     restart: unless-stopped
+    init: true
     stdin_open: true
     tty: true
     group_add:
