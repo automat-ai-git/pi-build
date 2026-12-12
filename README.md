@@ -21,7 +21,7 @@ cp settings.json.example settings.json
 docker compose -f docker-compose.pi.yml up --build -d
 ```
 
-Открыть: http://localhost:7683
+Веб-терминал доступен по адресу `http://pi:7681` внутри Docker-сети `localai_default`. Порт на хосте не публикуется. Для доступа из браузера используйте настроенный обратный прокси.
 
 > **Важно:** файл `.env` в `.gitignore` и не приезжает с `git clone`/`git pull`.
 > На каждой новой машине его нужно создать заново. Если `HOST_HOME` не задан,

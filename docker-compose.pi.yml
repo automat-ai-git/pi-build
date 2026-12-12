@@ -17,8 +17,6 @@ services:
       - "2000"
     networks:
       - localai_default
-    ports:
-      - "7683:7681"
     volumes:
       - ${HOST_HOME:?HOST_HOME не задан — скопируй .env.example в .env и укажи HOST_HOME}/workspace:/workspace
       - ${HOST_HOME}/pi-build/agent:/home/pi/.pi/agent
